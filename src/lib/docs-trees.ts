@@ -28,7 +28,7 @@ export const docsTrees: DocsTree[] = [
     name: "SPIFFE",
     href: "/docs/latest/spiffe-about/overview/",
     logo: spiffeLogo,
-    groups: [[null, ["spiffe-about", "spiffe-specs"]]],
+    groups: [[null, ["spiffe-about", "spiffe-applications", "spiffe-specs"]]],
   },
   {
     name: "SPIRE",
